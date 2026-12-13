@@ -2,11 +2,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=100&duration=1000&pause=1000&color=010101&center=true&random=false&width=1500&height=150&lines=Hello+there%2C;I+am+Mahmoud+Hossam;I+am+software+engineer)](https://git.io/typing-svg)
 
-  💼 Application Development and Integration Trainee at NTI
 
-  🎓 Software Engineer with a solid understanding of the Software Development Life Cycle (SDLC) and best practices
+  🎓 Software Engineer
 
-  📄 Know about my experiences [**CV**](https://drive.google.com/file/d/18P_KQNb57XQRk_IOFAbwJ1m77EfzSNZA/view?usp=sharing)
+  📄 Know about my experiences [**CV**](https://drive.google.com/file/d/16OPS1KWw6gnLKhHZ6deU-AXApTrdXUgw/view?usp=sharing)
 
   📫 How to reach me **mahmoud77mezo@gmail.com**
 
