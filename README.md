@@ -18,6 +18,14 @@
   <img src="https://img.shields.io/badge/Quora-%23B92B27.svg?&style=for-the-badge&logo=Quora&logoColor=white" />
 </a>
 
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoudhossammohamed/mahmoudhossammohamed/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoudhossammohamed/mahmoudhossammohamed/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation eating Mahmoud's GitHub contributions" src="https://raw.githubusercontent.com/mahmoudhossammohamed/mahmoudhossammohamed/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Languages and Tools
 
 <p align="left">
